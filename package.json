@@ -1,0 +1,22 @@
+{
+  "name": "notion-wa-reminder",
+  "version": "2.0.0",
+  "description": "Automated task reminder service — fetches tasks from Notion and sends WhatsApp group messages via whatsapp-web.js",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "RUN_ON_STARTUP=true node src/index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@notionhq/client": "^2.2.15",
+    "dotenv": "^16.4.5",
+    "node-cron": "^3.0.3",
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "^1.26.1"
+  },
+  "devDependencies": {},
+  "license": "MIT"
+}
